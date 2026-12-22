@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>S-T Enova - Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-mark">ST</span>
+      <span class="logo-text">S-T <span>Enova</span></span>
+    </a>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search gear, audio, accessories...">
+    </div>
+
+    <button id="cartBtn" class="cart-btn">
+      <span>Cart</span>
+      <span id="cartCount" class="cart-badge">0</span>
+    </button>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <div class="page-head">
+      <h2>All Products</h2>
+      <span class="sub-note">S-T Enova Essentials</span>
+    </div>
+    <div id="productGrid" class="product-grid">
+      <!-- Products yahan JS se load honge -->
+    </div>
+  </main>
+<!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark">ST</span>
+          <span class="logo-text">S-T <span>Enova</span></span>
+        </a>
+        <p>Quality tech accessories, audio gear, and workspace essentials delivered across Pakistan with reliable support.</p>
+        <div class="footer-contact">
+          <span>Email: support@stenova.pk</span>
+          <span>Phone: +92 300 0000000</span>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">All Products</a></li>
+          <li><a href="#searchInput">Accessories</a></li>
+          <li><a href="#searchInput">Audio Gear</a></li>
+          <li><a href="#searchInput">Wearables</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Care</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Shipping &amp; Delivery</a></li>
+          <li><a href="#">Returns &amp; Warranty</a></li>
+          <li><a href="#">FAQs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Stay Updated</h4>
+        <p class="footer-note">Get updates on new arrivals and exclusive offers.</p>
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thanks for subscribing to S-T Enova!'); this.reset();">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit">Join</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 S-T Enova. All rights reserved.</span>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <aside id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Cart</h3>
+      <button id="closeCartBtn" class="close-btn">&times;</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <p class="empty-msg">Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="total-row">
+        <span>Total:</span>
+        <span id="cartTotal">Rs. 0</span>
+      </div>
+      <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Background Overlay -->
+  <div id="overlay" class="overlay"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
